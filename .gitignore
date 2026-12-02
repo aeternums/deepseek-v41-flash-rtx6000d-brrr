@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.venv/
+mixed-million-result.json
+
+!results/*-code.log
+runs/

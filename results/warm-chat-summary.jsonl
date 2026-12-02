@@ -1,0 +1,7 @@
+{"variant": "base", "size": 100000, "prefix": "independent", "concurrency": 8, "aggregate_tps": 750.4, "ttft_ms": 683, "e2e_s": 5.34}
+{"variant": "base", "size": 100000, "prefix": "shared", "concurrency": 1, "aggregate_tps": 226.6, "ttft_ms": 257, "e2e_s": 2.258}
+{"variant": "base", "size": 100000, "prefix": "shared", "concurrency": 8, "aggregate_tps": 740.7, "ttft_ms": 683, "e2e_s": 5.379}
+{"variant": "base", "size": 200000, "prefix": "independent", "concurrency": 4, "aggregate_tps": 452.9, "ttft_ms": 623, "e2e_s": 4.167}
+{"variant": "base", "size": 200000, "prefix": "shared", "concurrency": 1, "aggregate_tps": 207.9, "ttft_ms": 307, "e2e_s": 2.461}
+{"variant": "base", "size": 200000, "prefix": "shared", "concurrency": 8, "aggregate_tps": 678.5, "ttft_ms": 742, "e2e_s": 5.709}
+{"variant": "base", "drafts": 19212.0, "draft_tokens": 41288.0, "accepted_tokens": 24993.0}
